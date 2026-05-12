@@ -1,4 +1,4 @@
-# CardiacGuard AI 🫀
+# CardiacGuard AI 
 
 **Multimodal AI-Based Early Cardiac Instability Detection and Automated Emergency Response System Using Wearable Sensors**
 
@@ -6,7 +6,7 @@
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
 ```bash
 # 1. Install dependencies
@@ -20,20 +20,20 @@ npm run dev
 open http://localhost:3000
 ```
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 cardiac-guard/
 ├── src/
 │   ├── app/                    # Next.js App Router pages
-│   │   ├── page.tsx            # 🏠 Landing page
-│   │   ├── about/              # ℹ️ About project
-│   │   ├── architecture/       # 🏗️ System architecture
-│   │   ├── dashboard/          # 📊 LIVE DASHBOARD (main feature)
-│   │   ├── ai-detection/       # 🧠 AI detection explained
-│   │   ├── research/           # 📚 Research & references
-│   │   ├── chatbot/            # 💬 AI chatbot (no API)
-│   │   └── contact/            # 📧 Contact page
+│   │   ├── page.tsx            #  Landing page
+│   │   ├── about/              #  About project
+│   │   ├── architecture/       #  System architecture
+│   │   ├── dashboard/          #  LIVE DASHBOARD (main feature)
+│   │   ├── ai-detection/       #  AI detection explained
+│   │   ├── research/           #  Research & references
+│   │   ├── chatbot/            #  AI chatbot (no API)
+│   │   └── contact/            #  Contact page
 │   ├── components/
 │   │   ├── charts/
 │   │   │   └── ECGChart.tsx    # Canvas-based ECG renderer
@@ -68,7 +68,7 @@ cardiac-guard/
 
 ---
 
-## 🎯 Dashboard Features
+##  Dashboard Features
 
 ### ECG Display Modes (Real Data from PTB-XL & MIT-BIH)
 | Mode | Source | Samples |
@@ -82,11 +82,11 @@ cardiac-guard/
 | Unclassified (Class 4) | MIT-BIH Test | 1,608 |
 
 ### Vital Signs Monitored
-- ❤️ **Heart Rate** (BPM) — from MAX30102 PPG
-- 📊 **HRV (SDNN)** (ms) — beat-to-beat variability
-- ⏱️ **RR Interval** (ms) — time between heartbeats
-- 🩸 **SpO2** (%) — blood oxygen saturation
-- 🎯 **CII** (0-100) — Cardiac Instability Index
+-  **Heart Rate** (BPM) — from MAX30102 PPG
+-  **HRV (SDNN)** (ms) — beat-to-beat variability
+-  **RR Interval** (ms) — time between heartbeats
+-  **SpO2** (%) — blood oxygen saturation
+-  **CII** (0-100) — Cardiac Instability Index
 
 ### CII Thresholds (derived from 1000 real ECG samples)
 | Range | Status | Action |
@@ -97,7 +97,7 @@ cardiac-guard/
 
 ---
 
-## 🔧 Hardware Setup
+##  Hardware Setup
 
 ### Components
 - **ESP32** — Main MCU + WiFi/BLE
@@ -122,7 +122,7 @@ MPU6050 (by ElectronicCats)
 
 ---
 
-## 🤖 Chatbot
+##  Chatbot
 
 The chatbot uses **zero external APIs** — pure rule-based NLP:
 - Regex pattern matching
@@ -134,7 +134,7 @@ The chatbot uses **zero external APIs** — pure rule-based NLP:
 
 ---
 
-## 📊 Data Sources
+##  Data Sources
 
 | Dataset | Provider | License |
 |---------|----------|---------|
@@ -143,13 +143,13 @@ The chatbot uses **zero external APIs** — pure rule-based NLP:
 
 ---
 
-## ⚠️ Disclaimer
+##  Disclaimer
 
 **This system is NOT a clinical diagnostic device.** It is intended for research and early-warning purposes only. All detections should be verified by a qualified medical professional. Do not use this to diagnose, treat, or manage any medical condition.
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 | Layer | Technology |
 |-------|-----------|
@@ -163,4 +163,4 @@ The chatbot uses **zero external APIs** — pure rule-based NLP:
 
 ---
 
-Built with ❤️ as a Final Year Engineering Project
+Built as a Final Year Engineering Project
